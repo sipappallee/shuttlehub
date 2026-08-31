@@ -29,7 +29,7 @@ const subArticles = [
 ];
 
 const categoryStyles: Record<string, string> = {
-    Atlit: "bg-[#eaf3ec] text-[#3c6e48]",
+    Athletes: "bg-[#eaf3ec] text-[#3c6e48]",
     Tournament: "bg-[#eef2fb] text-[#3452a3]",
     "Tips & Techniques": "bg-[#fdf1e3] text-[#a8631c]",
 };
@@ -39,24 +39,20 @@ export default function LatestArticle() {
         <section className="mx-auto max-w-7xl px-8 py-8 sm:px-12 lg:px-16">
             <div className="mb-6 flex items-center justify-between border-b border-gray-200 pb-4">
                 <h2 className="text-xl font-semibold text-[#1e2923] sm:text-2xl">
-                    Latest articles
+                    Latest News
                 </h2>
                 <Link href="/news" className="flex items-center gap-1 text-[#427934]">View All <ArrowRight size={14} /></Link>
 
             </div>
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-8">
-                <Link
-                    href={mainArticle.link}
-                    className="group overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all hover:shadow-md"
-                >
+                <Link href={mainArticle.link} className="group overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all hover:shadow-md">
                     <div className="relative aspect-[3/2] w-full overflow-hidden bg-gray-100">
                         <Image
                             src={mainArticle.image}
                             alt={mainArticle.title}
                             fill
                             className="object-cover transition-transform duration-500 group-hover:scale-105"
-                            sizes="(max-width: 1024px) 100vw, 50vw"
-                        />
+                            sizes="(max-width: 1024px) 100vw, 50vw" />
                     </div>
                     <div className="flex flex-col p-6 sm:p-7">
                         <span

@@ -22,7 +22,7 @@ export default function Hero() {
             <div className="mt-5 flex items-center gap-3 text-[11px] text-[#879089]">
               <span>Oct 20, 2026</span>
               <span>•</span>
-              <Link href="/detailartikel" className="flex items-center gap-1 text-[#427934]">Read article <ArrowRight size={14} /></Link>
+              <Link href="/news" className="flex items-center gap-1 text-[#427934]">Read article <ArrowRight size={14} /></Link>
             </div>
           </div>
 

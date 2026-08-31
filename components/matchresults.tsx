@@ -48,29 +48,31 @@ const matchResults = [
 const tournaments = [
     {
         dateMonth: "Aug",
-        dateDay: "17",
-        name: "Hydroplus Sirkuit Nasional B Bengkulu",
+        dateDay: "31",
+        name: "Badminton Championship",
         status: "Live",
-        location: "Bengkulu",
+        location: "Jawa Barat",
         description: "live now",
         image: "/foto/image.png",
     },
+
     {
-        dateMonth: "Aug",
-        dateDay: "24",
-        name: "Acibara Champion Cup",
+        dateMonth: "Sep",
+        dateDay: "4",
+        name: "Badminton Cup",
         status: "Registration open",
-        location: "Nusa Tenggara Barat",
-        description: "open until Aug 29",
+        location: "Jawa Tengah",
+        description: "open until Sep 12",
         image: "/foto/image.png",
     },
+
     {
-        dateMonth: "Aug",
-        dateDay: "26",
-        name: "Kejurda PBSI DIY 2026",
+        dateMonth: "Sep",
+        dateDay: "15",
+        name: "Badminton Open",
         status: "Upcoming",
-        location: "Daerah Istimewa Yogyakarta",
-        description: "runs through Aug 30",
+        location: "Sumatera Utara",
+        description: "runs through Sep 18",
         image: "/foto/image.png",
     },
 ];
@@ -172,13 +174,12 @@ export default function MatchResults() {
                                                 </h3>
 
                                                 <span
-                                                    className={`text-[10px] font-medium ${
-                                                        tournament.status === "Live"
-                                                            ? "text-red-500"
-                                                            : tournament.status === "Registration open"
-                                                                ? "text-[#778a6d]"
-                                                                : "text-[#7c8580]"
-                                                    }`}
+                                                    className={`text-[10px] font-medium ${tournament.status === "Live"
+                                                        ? "text-red-500"
+                                                        : tournament.status === "Registration open"
+                                                            ? "text-[#427934]"
+                                                            : "text-[#7c8580]"
+                                                        }`}
                                                 >
                                                     {tournament.status}
                                                 </span>
